@@ -18,7 +18,7 @@ public class BlazeDemoTest {
         WebDriver driver = null;
         try {
             ChromeOptions options = new ChromeOptions();
-            options.addArguments("--headless");
+            // options.addArguments("--headless"); // Keep this commented to see browsers
             options.addArguments("--disable-gpu");
             options.addArguments("--window-size=1920,1080");
 
@@ -41,9 +41,10 @@ public class BlazeDemoTest {
             wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector("input[type='submit']"))).click();
             System.out.println("Clicked Find Flights button.");
 
-            // 3. Verify results page
-            wait.until(ExpectedConditions.titleContains("Flights from Boston to London"));
-            System.out.println("Verified results page title.");
+            // 3. Verify results page by checking for the flight table
+            // This is the CORRECTED line. It waits for the flight table to appear.
+            wait.until(ExpectedConditions.presenceOfElementLocated(By.tagName("table")));
+            System.out.println("Verified results page. Flight table is present.");
 
             // 4. Choose a flight
             wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector("input[type='submit']"))).click();

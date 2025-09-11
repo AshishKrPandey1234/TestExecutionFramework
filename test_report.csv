@@ -1,1 +1,20 @@
 id,status,errorMessage,executionTime,testCaseId
+1,FAILED: UI Test case not implemented.,Test Failed: See console for details.,200,5
+2,FAILED: UI Test case not implemented.,Test Failed: See console for details.,200,2
+3,FAILED: UI Test case not implemented.,Test Failed: See console for details.,10,6
+4,FAILED: UI Test case not implemented.,Test Failed: See console for details.,6,8
+5,FAILED: UI Test case not implemented.,Test Failed: See console for details.,10,9
+6,PASSED,null,33588,3
+7,PASSED,null,34797,1
+8,PASSED,null,3164,12
+9,PASSED,null,3203,11
+10,FAILED,null,2499,13
+11,FAILED,null,765,14
+12,FAILED,null,771,15
+13,FAILED,null,570,16
+14,FAILED,null,328,17
+15,FAILED,null,622,18
+16,FAILED,null,303,20
+17,FAILED,null,688,19
+18,FAILED: Expected condition failed: waiting for presence of element located by: By.id: name (tried for 15 second(s) with 500 milliseconds interval),Test Failed: See console for details.,42492,10
+19,FAILED: Expected condition failed: waiting for presence of element located by: By.id: name (tried for 15 second(s) with 500 milliseconds interval),Test Failed: See console for details.,44187,7
